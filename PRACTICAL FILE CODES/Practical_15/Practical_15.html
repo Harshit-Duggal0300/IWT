@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive News</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; }
+    header { background: #183b5b; color: white; padding: 2vh 4vw; }
+    main { width: min(92%, 1100px); margin: 24px auto; }
+    .layout { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; }
+    article, aside { padding: 1rem; background: #f0f3f6; }
+    h1 { font-size: clamp(1.5rem, 4vw, 2.5rem); }
+    img { max-width: 100%; height: auto; }
+    @media (max-width: 768px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      main { width: 94%; }
+      header { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Campus News Portal</h1></header>
+  <main class="layout">
+    <article><h2>Technology News</h2>
+      <p>Read the latest campus technology updates and announcements.</p>
+      <img src="news.jpg" alt="Campus technology event" />
+    </article>
+    <aside><h2>Latest Updates</h2><ul>
+      <li>Workshop announcement</li><li>Student club news</li>
+    </ul></aside>
+  </main>
+</body>
+</html>

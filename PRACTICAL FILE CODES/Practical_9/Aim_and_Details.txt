@@ -1,0 +1,8 @@
+Practical 9: Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+=================================================================================================================================================================================================================================================================================
+
+Aim:
+To design a simple student portal with clear navigation, consistent controls, readable content and visible form feedback.
+Requirements:
+Text editor and a modern web browser.
+Procedure / Program:

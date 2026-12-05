@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo Classes and Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; }
+    a { color: navy; }
+    a:hover { color: crimson; }
+    a:focus { outline: 2px solid orange; }
+    li:first-child { font-weight: bold; }
+    li:nth-child(even) { background: #eeeeee; }
+    .notice::before { content: "Note: "; font-weight: bold; }
+    .notice::after { content: " ✓"; color: green; }
+    .button:hover { background: navy; color: white; }
+    .button { display: inline-block; padding: 10px; border: 1px solid navy; }
+  </style>
+</head>
+<body>
+  <h1>Campus Resources</h1>
+  <p class="notice">Applications close on Friday.</p>
+  <ul><li>Library</li><li>Laboratory</li><li>Sports Centre</li></ul>
+  <p><a href="https://www.w3.org/">Visit W3C</a></p>
+  <a class="button" href="#resources">Explore</a>
+  <section id="resources"><h2>Resources</h2></section>
+</body>
+</html>

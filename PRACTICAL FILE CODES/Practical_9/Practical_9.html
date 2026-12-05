@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:0;color:#222;line-height:1.5}
+    header,footer{background:#183b5b;color:white;padding:16px}
+    nav{background:#eaf0f5;padding:12px;display:flex;gap:18px;flex-wrap:wrap}
+    nav a{color:#183b5b}
+    main{max-width:850px;margin:24px auto;padding:0 16px}
+    section{border:1px solid #ccc;padding:16px;margin:14px 0;border-radius:6px}
+    button{padding:9px 16px;cursor:pointer}
+  </style>
+</head>
+<body>
+  <header><h1>Student Portal</h1><p>Academic information at one place</p></header>
+  <nav aria-label="Main navigation">
+    <a href="#dashboard">Dashboard</a><a href="#notices">Notices</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+  <main>
+    <section id="dashboard"><h2>Dashboard</h2>
+      <p>Welcome. View your academic updates here.</p>
+      <button type="button" onclick="alert('Dashboard opened')">View Dashboard</button>
+    </section>
+    <section id="notices"><h2>Notices</h2><p>Check this section for announcements.</p></section>
+    <section id="feedback"><h2>Send Feedback</h2>
+      <form id="feedbackForm">
+        <label for="message">Your feedback:</label><br>
+        <textarea id="message" required rows="3"></textarea><br>
+        <button>Send</button>
+      </form>
+      <p id="status" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer>Student Portal</footer>
+  <script>
+    document.querySelector('#feedbackForm').addEventListener('submit', e=>{
+      e.preventDefault();
+      document.querySelector('#status').textContent='Feedback recorded for this demo.';
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>

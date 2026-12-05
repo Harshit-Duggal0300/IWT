@@ -1,0 +1,8 @@
+Practical 17: Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+=========================================================================================================================================================
+
+Aim:
+To demonstrate CSS transform, transition and keyframe animation effects on common interface elements.
+Requirements:
+Text editor and browser.
+Procedure / Program:

@@ -1,0 +1,8 @@
+Practical 19: Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+=========================================================================================================================================
+
+Aim:
+To build a responsive student portal interface using Bootstrap navigation, form controls, buttons, cards and grid components.
+Requirements:
+Internet connection, text editor and browser; Bootstrap 5.3.3 CDN.
+Procedure / Program:

@@ -1,0 +1,24 @@
+Practical 23: Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+========================================================================================================================================================================================================================================
+
+Aim:
+To maintain an existing website by safely updating content, checking links, validating markup and checking accessibility and responsiveness.
+Requirements:
+Deployed website source/repository, browser, W3C validators and keyboard/device testing.
+Procedure / Program:
+PROCEDURE
+1. Open the source repository and identify the page/content that needs an update.
+2. Edit the relevant HTML/CSS/asset files. Keep filenames and relative paths consistent.
+3. Search the project for href and src values. Open each internal page and external link to check for broken destinations.
+4. Correct incorrect paths, missing files and outdated URLs.
+5. Validate each updated HTML page at https://validator.w3.org/ and CSS at https://jigsaw.w3.org/css-validator/.
+6. Check accessibility: heading order, labels, alt text, keyboard focus, link purpose and colour contrast.
+7. Test narrow, medium and wide screen sizes; check for clipped content and horizontal scrolling.
+8. Preview locally, then commit and push the approved changes:
+   git add .
+   git commit -m "Update and maintain website"
+   git push
+9. After the hosting service publishes the update, revisit the live page and verify the changed content and links.
+10. Keep a dated maintenance log of changes and issues found.
+Result / Conclusion:
+Maintenance is complete only after the actual source and live website have been checked. Record the changes and verification evidence from your own deployment.

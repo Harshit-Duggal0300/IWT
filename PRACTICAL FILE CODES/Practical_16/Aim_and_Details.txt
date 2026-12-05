@@ -1,0 +1,8 @@
+Practical 16: Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo-elements ::before and ::after to insert decorative or functional content without modifying HTML.
+======================================================================================================================================================================================
+
+Aim:
+To use pseudo-classes for interactive states and ::before/::after pseudo-elements to add content through CSS.
+Requirements:
+Text editor and browser.
+Procedure / Program:

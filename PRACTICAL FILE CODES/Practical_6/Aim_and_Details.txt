@@ -1,0 +1,8 @@
+Practical 6: A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+===============================================================================================================================================================================================================================
+
+Aim:
+To create a student registration form demonstrating common HTML5 form controls.
+Requirements:
+Text editor and a modern web browser.
+Procedure / Program:

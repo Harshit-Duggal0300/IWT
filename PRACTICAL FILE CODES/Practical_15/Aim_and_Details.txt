@@ -1,0 +1,8 @@
+Practical 15: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+========================================================================================================================================================================================
+
+Aim:
+To build a responsive news layout using the viewport meta tag, relative sizing, breakpoints and media queries.
+Requirements:
+Text editor and browser responsive/device emulation tools.
+Procedure / Program:

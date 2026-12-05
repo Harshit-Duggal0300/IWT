@@ -1,0 +1,27 @@
+Practical 20: A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+====================================================================================================================================================================================================================================================================================================
+
+Aim:
+To use browser Developer Tools and online validators to locate and correct HTML, CSS, layout and link errors.
+Requirements:
+Browser with Developer Tools; internet access to W3C validators.
+Procedure / Program:
+PROCEDURE
+1. Open the supplied college webpage in Chrome or Edge.
+2. Press F12. In Elements/Inspector, inspect the misaligned element and its computed styles.
+3. In Console, note JavaScript errors and failed resource messages.
+4. In Network, reload the page and identify 404 responses or incorrect file paths.
+5. Edit the HTML/CSS source: close missing tags, correct misspelled properties, fix selector names, paths and invalid values.
+6. Use the Styles panel to test a CSS correction; then save the correction in the source file.
+7. Validate HTML at https://validator.w3.org/ and CSS at https://jigsaw.w3.org/css-validator/.
+8. Fix reported errors, reload, and repeat the checks.
+9. Test every navigation link and resource. Record only issues actually observed.
+
+EXAMPLE CORRECTIONS
+Wrong: <a href="about.htm">About</a> (when the file is about.html)
+Correct: <a href="about.html">About</a>
+
+Wrong CSS: .container { widht: 80%; }
+Correct CSS: .container { width: 80%; }
+Result / Conclusion:
+Capture genuine Developer Tools/validator observations after performing the steps. Do not mark the page as error-free until the checks have actually been run.

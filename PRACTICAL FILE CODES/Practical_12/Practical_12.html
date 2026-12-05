@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile - CSS Selectors</title>
+  <style>
+    body { font-family: Arial, sans-serif; color: #333; }
+    p { color: darkslategray; }             /* element */
+    .info { padding: 8px; }                  /* class */
+    #student-name { color: navy; }           /* ID */
+    a[target="_blank"] { text-decoration: underline; } /* attribute */
+    .info p { background: #eeeeee; }         /* combined */
+    p { color: teal; }
+    .info p { color: darkgreen; }            /* higher specificity */
+  </style>
+</head>
+<body>
+  <h1 id="student-name">Student Profile</h1>
+  <section class="info">
+    <p>Name: Alex Student</p>
+    <p>Course: Computer Science</p>
+  </section>
+  <p>CSS text colour is inherited only where a child has no overriding rule.</p>
+  <a href="https://www.w3.org/" target="_blank" rel="noopener">
+    Web standards
+  </a>
+</body>
+</html>

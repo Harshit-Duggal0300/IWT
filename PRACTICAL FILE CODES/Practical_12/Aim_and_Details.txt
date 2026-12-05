@@ -1,0 +1,8 @@
+Practical 12: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+===========================================================================================================================================================
+
+Aim:
+To demonstrate common CSS selectors, selector combinations, specificity and inherited properties.
+Requirements:
+Text editor and browser.
+Procedure / Program:

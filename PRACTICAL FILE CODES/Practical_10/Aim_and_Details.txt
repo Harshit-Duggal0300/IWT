@@ -1,0 +1,8 @@
+Practical 10: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+==============================================================================================================================================================================================================================================================================================
+
+Aim:
+To improve accessibility through semantic landmarks, labels, alternative text, keyboard focus and live status feedback.
+Requirements:
+Text editor and browser; keyboard for navigation testing.
+Procedure / Program:

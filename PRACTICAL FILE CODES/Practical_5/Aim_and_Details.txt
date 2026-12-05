@@ -1,0 +1,9 @@
+Practical 5: Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+===================================================================================================================================
+
+Aim:
+To embed image, audio and video resources in a college event webpage using HTML5 media elements.
+Requirements:
+Text editor, browser, and local media files named campus-event.jpg, event-audio.wav and event-video.mp4.
+Procedure / Program:
+

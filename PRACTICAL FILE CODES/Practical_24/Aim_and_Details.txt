@@ -1,0 +1,8 @@
+Practical 24: Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+======================================================================================================================================================================
+
+Aim:
+To develop a compact responsive campus event website integrating HTML5 structure, custom CSS, Bootstrap components, JavaScript interaction, testing and deployment preparation.
+Requirements:
+Text editor, browser, internet connection for Bootstrap CDN, and Git/GitHub account for optional deployment. Save the following as index.html.
+Procedure / Program:

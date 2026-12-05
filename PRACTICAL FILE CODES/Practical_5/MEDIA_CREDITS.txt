@@ -1,0 +1,7 @@
+Video: College Festival Celebration
+Creator: Babitha Shetty
+Source: https://commons.wikimedia.org/wiki/File:College_Festival_Celebration.webm
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+Adaptation: Resized to 640 pixels wide and re-encoded as MP4 to reduce download size.
+License terms: https://creativecommons.org/licenses/by-sa/4.0/
+Included file: event-video.mp4

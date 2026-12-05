@@ -1,0 +1,8 @@
+Practical 8: Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+==========================================================================================================================================================
+
+Aim:
+To create a search-friendly course page using descriptive metadata, a favicon, semantic structure and meaningful headings.
+Requirements:
+Text editor, browser and a favicon image file named favicon.ico.
+Procedure / Program:

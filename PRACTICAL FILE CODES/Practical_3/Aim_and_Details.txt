@@ -1,0 +1,8 @@
+Practical 3: Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+===========================================================================================================================================
+
+Aim:
+To structure a department webpage using semantic HTML5 elements that describe the purpose of each content region.
+Requirements:
+Text editor and a modern web browser.
+Procedure / Program:

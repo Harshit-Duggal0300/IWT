@@ -1,0 +1,8 @@
+Practical 11: Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+=================================================================================================================================================================
+
+Aim:
+To apply inline, internal and external CSS and demonstrate selectors, colours, units and typography.
+Requirements:
+Text editor and browser. Create index.html and style.css in one folder.
+Procedure / Program:

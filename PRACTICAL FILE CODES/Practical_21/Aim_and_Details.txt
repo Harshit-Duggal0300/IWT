@@ -1,0 +1,25 @@
+Practical 21: A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+====================================================================================================================================================================================================================================================================================
+
+Aim:
+To evaluate cross-browser and responsive behaviour and apply basic image, CSS and media optimization techniques.
+Requirements:
+College event webpage, Chrome/Edge/Firefox (where available), browser Developer Tools and image optimization utility.
+Procedure / Program:
+PROCEDURE
+1. Open the event webpage in at least two available browsers.
+2. Test common viewport widths (for example 375 px, 768 px and 1366 px) using responsive/device emulation.
+3. Check navigation, text wrapping, image sizing, media controls, forms and horizontal overflow.
+4. Open Network and Performance panels. Reload with cache disabled and note slow or large resources.
+5. Optimize images: resize to display dimensions, compress them and use WebP where supported. Keep meaningful alt text.
+6. Add responsive image sizing: img { max-width:100%; height:auto; }.
+7. Minify production CSS and remove unused rules after checking dependencies.
+8. Use appropriately compressed media and provide multiple formats only when needed.
+9. Re-test each browser and viewport; compare load behaviour and document measured findings.
+
+OPTIONAL RESPONSIVE IMAGE
+<img src="event-800.webp" alt="College event"
+     srcset="event-400.webp 400w, event-800.webp 800w"
+     sizes="(max-width:600px) 100vw, 800px" loading="lazy">
+Result / Conclusion:
+Enter actual browser names, viewport sizes, issues and measured performance in your lab observations. Do not claim a performance improvement without comparing measurements.

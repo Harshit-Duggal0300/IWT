@@ -1,0 +1,8 @@
+Practical 18: Develop a Web Page Layout using Bootstrap Grid System and Utility Classes
+=======================================================================================
+
+Aim:
+To create a responsive page layout using the Bootstrap grid, containers, rows, columns and utility classes.
+Requirements:
+Internet connection for the Bootstrap CDN, text editor and browser.
+Procedure / Program:

@@ -1,0 +1,8 @@
+Practical 2: Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+=============================================================================================================================================================================
+
+Aim:
+To create a valid HTML5 personal profile page and practise headings, paragraphs, text formatting, comments and hyperlinks.
+Requirements:
+Text editor and a modern web browser.
+Procedure / Program:
