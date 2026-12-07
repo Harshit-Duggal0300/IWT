@@ -1,0 +1,14 @@
+Practical 1: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+=======================================================================================================================
+
+Aim:
+To understand how a browser (client) communicates with a web server and to inspect HTTP requests and responses using browser Developer Tools.
+
+Requirements:
+Computer, a text editor, a modern browser, and an internet connection.
+
+Theory / Procedure:
+The browser acts as the client: it sends HTTP requests for pages and resources. The server processes each request and returns a status, headers and resource data. DNS resolves the host, while TCP/TLS carries HTTPS traffic. To observe a live exchange, open a webpage, open Developer Tools, select Network, reload, and choose a document or resource to inspect its URL, method, status and headers. The HTML below is an illustrative model of the same flow.
+
+Result / Conclusion:
+The demo illustrates the client, network and server steps and includes a sample Network panel. The live Developer Tools capture below shows the example.com document and s.js requests returning 304 Not Modified; 2 requests transferred 408 B and loaded 2.5 kB of resources. A 304 response lets the browser reuse unchanged cached content. The selected document request shows GET, 304 Not Modified and its request headers.

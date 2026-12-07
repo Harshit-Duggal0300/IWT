@@ -1,0 +1,58 @@
+<!-- Save as client_server.html and open it in a browser. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client-Server Architecture and HTTP Observation</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f6fa; color: #26394d; font: 15px Arial, sans-serif; }
+header { padding: 16px 24px; background: #173b5e; color: white; }
+h1 { margin: 0; font-size: 21px; }
+header p { margin: 5px 0 0; color: #dbe6ef; font-size: 12px; }
+main { max-width: 1060px; margin: 22px auto; padding: 0 18px; }
+.flow { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.node { min-width: 190px; padding: 13px; border: 1px solid #91a8bd; border-radius: 7px; background: white; text-align: center; }
+.node strong, .node span { display: block; }
+.node span { margin-top: 4px; color: #65788b; font-size: 12px; }
+.arrow { color: #245b83; font-size: 13px; text-align: center; }
+.panel { display: grid; grid-template-columns: 1fr 1.2fr; margin-top: 20px; border-radius: 6px; background: #1e232a; color: #eef2f5; }
+.panel h2 { grid-column: 1 / -1; margin: 0; padding: 9px 14px; border-bottom: 1px solid #444b54; font-size: 14px; }
+table { width: 100%; padding: 8px; border-collapse: collapse; font: 12px Consolas, monospace; }
+th, td { padding: 7px 5px; border-bottom: 1px solid #343a42; text-align: left; }
+th { color: #aeb9c2; }
+.ok { color: #7bd19a; }
+.details { padding: 14px; border-left: 1px solid #444b54; font: 12px/1.7 Consolas, monospace; }
+.key { color: #ef8b84; }
+.note { margin-top: 10px; color: #586b7f; font-size: 12px; }
+</style>
+</head>
+<body>
+<header><h1>Client-Server Architecture and HTTP Observation</h1>
+<p>IWT Practical | 2610990300</p></header>
+<main>
+<section class="flow" aria-label="Client and server request flow">
+<div class="node"><strong>Client (Browser)</strong><span>Initiates an HTTP request</span></div>
+<div class="arrow">GET /index.html →<br>← 200 OK</div>
+<div class="node"><strong>Network / DNS</strong><span>Resolves host and transports data</span></div>
+<div class="arrow">Forwards request →<br>← Returns response</div>
+<div class="node"><strong>Web Server</strong><span>Processes and responds</span></div>
+</section>
+<section class="panel">
+<h2>Illustrative Network panel</h2>
+<table><tr><th>Name</th><th>Status</th><th>Type</th></tr>
+<tr><td>index.html</td><td class="ok">200</td><td>document</td></tr>
+<tr><td>styles.css</td><td class="ok">200</td><td>stylesheet</td></tr>
+<tr><td>banner.svg</td><td class="ok">200</td><td>image</td></tr></table>
+<div class="details">
+<div><span class="key">Request URL:</span> http://127.0.0.1:5500/index.html</div>
+<div><span class="key">Request Method:</span> GET</div>
+<div><span class="key">Status Code:</span> <span class="ok">200 OK</span></div>
+<div><span class="key">Response Headers:</span> Content-Type: text/html</div>
+<div><span class="key">Request Headers:</span> User-Agent: Chrome</div>
+</div></section>
+<p class="note">Illustrative output; use browser Developer Tools to inspect live traffic.</p>
+</main>
+</body>
+</html>
